@@ -1,0 +1,27 @@
+name: desafio1
+description: A Flutter project to test BoxFit properties
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Otras dependencias si las tienes
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # IMPORTANTE: Los assets deben tener 2 espacios de indentación
+  assets:
+    - assets/images/
